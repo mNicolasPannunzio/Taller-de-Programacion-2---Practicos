@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico2y3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico2y3\\mdiparent1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|solutionrelative:mdiparent1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico2y3\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico2y3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico2y3\\mdiparent1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53901C42-3E05-4B8E-92A7-8CB546735D31}|Practico2y3.csproj|solutionrelative:mdiparent1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MDIParent1.cs",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\MDIParent1.cs",
+              "RelativeDocumentMoniker": "MDIParent1.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\MDIParent1.cs",
+              "RelativeToolTip": "MDIParent1.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T23:16:47.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T23:11:16.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MDIParent1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\MDIParent1.cs",
+              "RelativeDocumentMoniker": "MDIParent1.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\MDIParent1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "MDIParent1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T22:54:19.654Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAFkBAAAAAAAAAAAxwM4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T22:59:03.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAiwFUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T22:58:46.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico2y3\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-16T21:20:27.327Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

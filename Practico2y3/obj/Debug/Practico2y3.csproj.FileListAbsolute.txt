@@ -1,0 +1,11 @@
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\bin\Debug\Practico2y3.exe.config
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\bin\Debug\Practico2y3.exe
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\bin\Debug\Practico2y3.pdb
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.csproj.AssemblyReference.cache
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.Form1.resources
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.Properties.Resources.resources
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.csproj.GenerateResource.cache
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.csproj.CoreCompileInputs.cache
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.exe
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.pdb
+C:\Users\nico8\OneDrive\Escritorio\Lic. Sistemas\3er año\Taller de Programacion II\Practica\Practico2y3\obj\Debug\Practico2y3.MDIParent1.resources

@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C81E51C-54A8-4B86-8F36-BE0C4A00A0AE}|Practico4.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9C81E51C-54A8-4B86-8F36-BE0C4A00A0AE}|Practico4.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C81E51C-54A8-4B86-8F36-BE0C4A00A0AE}|Practico4.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C81E51C-54A8-4B86-8F36-BE0C4A00A0AE}|Practico4.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C81E51C-54A8-4B86-8F36-BE0C4A00A0AE}|Practico4.csproj|c:\\users\\nico8\\onedrive\\escritorio\\lic. sistemas\\3er a\u00F1o\\taller de programacion ii\\practica\\practico4\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C81E51C-54A8-4B86-8F36-BE0C4A00A0AE}|Practico4.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAgwHMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:44:13.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAiwH8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T18:43:50.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\nico8\\OneDrive\\Escritorio\\Lic. Sistemas\\3er a\u00F1o\\Taller de Programacion II\\Practica\\Practico4\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-19T17:20:27.879Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
